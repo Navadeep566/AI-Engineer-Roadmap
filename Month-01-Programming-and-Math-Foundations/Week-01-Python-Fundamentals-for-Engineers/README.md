@@ -1,51 +1,46 @@
 # Week 1 - Python Fundamentals for Engineers
 
-## 🎯 Objective
+## Objective
 
 Build a strong foundation in Python programming required for AI Engineering.
 
 ---
 
-## 📚 Topics to Learn
+## Topics Covered
 
-- Variables, Data Types & Operators
-- Control Flow (if/else, loops, comprehensions)
+- Variables
+- Data Types
+- Loops
 - Functions
-- *args & **kwargs
-- Scope
 - Lists
-- Tuples
 - Dictionaries
-- Sets
-- String Manipulation
-- f-Strings
-- File I/O (Text, CSV, JSON)
-- Exception Handling (try/except)
+- File Handling
+- Exception Handling
 
 ---
 
-## 🎯 Weekly Goal
+# Project
 
-Become comfortable writing Python programs and complete one portfolio-worthy project using only the concepts learned this week.
+## AI Learning Tracker
 
----
+### Features
 
-## 🚀 Weekly Milestone Project
+- Add Topics
+- View Topics
+- Mark Topics Completed
+- Delete Topics
+- Save Progress
+- Load Progress
 
-> To be built after completing all Week 1 topics.
+### Files
 
-(Project name will be decided at the end of the week.)
+- AI_Learning_Tracker.py
+- progress.txt
 
----
+### Concepts Used
 
-## ✅ Progress Tracker
-
-- [ ] Variables, Data Types & Operators
-- [ ] Control Flow
-- [ ] Functions
-- [ ] Core Data Structures
-- [ ] String Manipulation
-- [ ] File I/O
-- [ ] Exception Handling
-- [ ] Weekly Project
-- [ ] Push to GitHub
+- Lists
+- Dictionaries
+- CRUD Operations
+- File Handling
+- try-except
